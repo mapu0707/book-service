@@ -1,0 +1,30 @@
+###
+GET http://localhost:8080/api/books
+
+###
+POST http://localhost:8080/api/books
+Content-Type: application/json
+
+{
+    "isbn":"234567",
+    "title":"Programando Angular con Maria",
+    "author":"Maria Rojas"
+}
+
+###
+PUT http://localhost:8080/api/books/234567
+Content-Type: application/json
+
+{
+    "isbn":"234567",
+    "title":"Programando Angular con Maria",
+    "author":"Maria Paula Rojas"
+}
+
+###
+GET http://localhost:8080/api/books/123456
+
+###
+DELETE http://localhost:8080/api/books/123456
+
+
